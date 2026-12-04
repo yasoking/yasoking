@@ -1,8 +1,8 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D2137,100:2474B5&height=180&section=header&text=Yaser%20Raslan&fontSize=46&fontColor=FFFFFF&animation=fadeIn" alt="Yaser Raslan" width="100%" />
 </p>
-<h3 align="center">Mechatronics Engineer · AI Automation · Robotics &amp; UAV Systems</h3>
-<p align="center">Building intelligent systems at the intersection of mechanical engineering, software and applied AI.</p>
+<h3 align="center">Mechatronics Engineer · Robotics &amp; UAV Systems · AI Automation</h3>
+<p align="center">I design, build and test UAVs and robots, and I automate the engineering work around them with applied AI.</p>
 <p align="center">
 <a href="https://www.linkedin.com/in/yaser-raslan/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn" /></a>
 <a href="https://github.com/yasoking?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-24292F?style=for-the-badge&amp;logo=github" alt="Projects" /></a>
@@ -11,36 +11,22 @@
 
 ## Engineering Highlights
 
-| AI Engineering Studio | Structural Optimization | UAV Engineering |
+| UAV Engineering | Structural Optimization | Applied AI |
 | :---: | :---: | :---: |
-| **9 Docker service definitions** | **66.36% mass reduction** | **Physical cargo UAV prototype** |
-| 3 visualization engines | Simulated factor of safety: 2.72 | TEKNOFEST 2026 practical stage |
+| **Physical cargo UAV built and flight tested** | **66.36% mass reduction** | **End-to-end AI automation pipelines** |
+| Reached the TEKNOFEST 2026 practical stage | Bracket redesign: 75.78 g → 25.49 g (simulated FoS 2.72) | n8n · local LLMs · Docker · Redis |
 
 ## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/yasoking/ai-engineering-video-studio"><img src="https://raw.githubusercontent.com/yasoking/ai-engineering-video-studio/main/images/english-airfoil-animation.png" width="100%" alt="Engineering video output" /></a>
-<h3><a href="https://github.com/yasoking/ai-engineering-video-studio">AI Engineering Video Studio</a></h3>
-<p>Scientific research, local LLMs, asynchronous rendering and automated media validation.</p>
-<img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&amp;logoColor=white" /> <img src="https://img.shields.io/badge/n8n-EA4B71" />
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/yasoking/ai-autonomous-cargo-quadcopter"><img src="https://raw.githubusercontent.com/yasoking/ai-autonomous-cargo-quadcopter/main/images/solidworks-render.jpg" width="100%" alt="Cargo quadcopter CAD" /></a>
 <h3><a href="https://github.com/yasoking/ai-autonomous-cargo-quadcopter">AI Autonomous Cargo Quadcopter</a></h3>
 <p>Mechanical design, computer vision, physical manufacturing and flight testing. Reached the TEKNOFEST practical stage.</p>
 <img src="https://img.shields.io/badge/SolidWorks-DA291C" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8" /> <img src="https://img.shields.io/badge/Pixhawk-555555" />
 </td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/yasoking/ai-university-admissions-assistant"><img src="https://raw.githubusercontent.com/yasoking/ai-university-admissions-assistant/main/screenshots/main-workflow.png.png" width="100%" alt="Admissions workflow" /></a>
-<h3><a href="https://github.com/yasoking/ai-university-admissions-assistant">AI University Admissions Assistant</a></h3>
-<p>Multilingual conversational AI, voice processing, Redis memory, deduplication and structured university search.</p>
-<img src="https://img.shields.io/badge/n8n-EA4B71" /> <img src="https://img.shields.io/badge/Redis-DC382D" /> <img src="https://img.shields.io/badge/Gemini-4285F4" />
-</td>
-<td valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/yasoking/Topology-Optimization-Bracket-SolidWorks"><img src="https://raw.githubusercontent.com/yasoking/Topology-Optimization-Bracket-SolidWorks/main/CAD/topology_optimized.png" width="100%" alt="Optimized bracket" /></a>
 <h3><a href="https://github.com/yasoking/Topology-Optimization-Bracket-SolidWorks">Topology Optimization</a></h3>
 <p>Structural simulation and lightweight design: mass reduced from 75.78 g to 25.49 g under modeled conditions.</p>
@@ -55,6 +41,20 @@
 <img src="https://img.shields.io/badge/SolidWorks-DA291C" /> <img src="https://img.shields.io/badge/XFLR5-2563EB" />
 </td>
 <td valign="top">
+<a href="https://github.com/yasoking/ai-engineering-video-studio"><img src="https://raw.githubusercontent.com/yasoking/ai-engineering-video-studio/main/images/english-airfoil-animation.png" width="100%" alt="Engineering video output" /></a>
+<h3><a href="https://github.com/yasoking/ai-engineering-video-studio">AI Engineering Video Studio</a></h3>
+<p>Automated educational engineering videos: scientific research, local LLMs, asynchronous rendering and automated media validation.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&amp;logoColor=white" /> <img src="https://img.shields.io/badge/n8n-EA4B71" />
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/yasoking/ai-university-admissions-assistant"><img src="https://raw.githubusercontent.com/yasoking/ai-university-admissions-assistant/main/screenshots/main-workflow.png.png" width="100%" alt="Admissions workflow" /></a>
+<h3><a href="https://github.com/yasoking/ai-university-admissions-assistant">AI University Admissions Assistant</a></h3>
+<p>Multilingual conversational AI, voice processing, Redis memory, deduplication and structured university search.</p>
+<img src="https://img.shields.io/badge/n8n-EA4B71" /> <img src="https://img.shields.io/badge/Redis-DC382D" /> <img src="https://img.shields.io/badge/Gemini-4285F4" />
+</td>
+<td valign="top">
 <a href="https://github.com/yasoking/ai-email-autoresponder"><img src="https://github.com/user-attachments/assets/f5c1f811-8c7c-45f2-a354-8f24ef5d16b6" width="100%" alt="Email automation workflow" /></a>
 <h3><a href="https://github.com/yasoking/ai-email-autoresponder">AI Email Autoresponder</a></h3>
 <p>PDF knowledge processing, contextual LLM responses and Gmail automation.</p>
@@ -65,11 +65,11 @@
 
 ## Technical Toolkit
 
-**AI, software & automation**
+**Robotics, UAV & embedded systems**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-333333?style=for-the-badge) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge)
+![Pixhawk](https://img.shields.io/badge/Pixhawk-555555?style=for-the-badge) ![PX4](https://img.shields.io/badge/PX4-3B5998?style=for-the-badge) ![ArduPilot](https://img.shields.io/badge/ArduPilot-1E1E1E?style=for-the-badge) ![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge) ![Simulink](https://img.shields.io/badge/Simulink-E87722?style=for-the-badge) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi)
 
-REST APIs · Webhooks · LLM integration · Structured data · Asynchronous processing · SQL · Idempotency
+PID control · Sensor integration · Gazebo · KiCad · Proteus
 
 **Mechanical design & simulation**
 
@@ -77,22 +77,22 @@ REST APIs · Webhooks · LLM integration · Structured data · Asynchronous proc
 
 CAD assemblies · FEA · CFD · Aerodynamics · Weight optimization · Prototyping
 
-**Robotics, control & embedded systems**
+**AI, software & automation**
 
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge) ![Simulink](https://img.shields.io/badge/Simulink-E87722?style=for-the-badge) ![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-333333?style=for-the-badge)
 
-PID control · Sensor integration · Gazebo · KiCad · Proteus · Pixhawk · PX4 · ArduPilot
+REST APIs · Webhooks · LLM integration · Structured data · Asynchronous processing · SQL · Idempotency
 
 ## Additional Projects
 
 | Project | Focus |
 | --- | --- |
-| [AI Expense Tracker](https://github.com/yasoking/ai-expense-tracker) | Voice and text to structured financial records |
-| [AI News Publisher](https://github.com/yasoking/ai-news-blog-publisher) | Scheduled content automation and REST APIs |
 | [Search and Rescue UAV](https://github.com/yasoking/search_rescue_uav) | UAV engineering concept |
 | [Multi-UAV Search and Rescue Carrier](https://github.com/yasoking/multi-uav-search-rescue-carrier) | Multi-UAV engineering concept |
+| [AI Expense Tracker](https://github.com/yasoking/ai-expense-tracker) | Voice and text to structured financial records |
+| [AI News Publisher](https://github.com/yasoking/ai-news-blog-publisher) | Scheduled content automation and REST APIs |
 
-**In development / not yet published:** AI Receptionist & Appointment Management Platform, ESP32 Self-Balancing Robot, Employee Attendance & Notification Automation.
+**In development / not yet published:** ESP32 Self-Balancing Robot, AI Receptionist & Appointment Management Platform, Employee Attendance & Notification Automation.
 
 ## Education & Languages
 
@@ -102,7 +102,7 @@ Arabic — Native · English — C2 · Turkish — C1 (self-reported proficiency
 
 ## Let's Connect
 
-Open to junior engineering, AI automation, robotics, mechanical design, remote and freelance opportunities.
+Open to junior robotics, UAV and mechanical design roles, as well as AI automation, remote and freelance opportunities.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/yaser-raslan/)
 
